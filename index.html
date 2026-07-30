@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Girlfriend Day Sayanggkuu ❤️</title>
+  <meta name="description" content="Happy Girlfriend Day Sayanggkuu ❤️ - Midnight Love Romance">
+  <meta name="theme-color" content="#0a0a2e">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Prevent FOUC */
+    body { opacity: 0; }
+    body.loaded { opacity: 1; transition: opacity 0.3s ease; }
+  </style>
+</head>
+<body>
+  <!-- ===== LOADING SCREEN ===== -->
+  <div id="loading-screen">
+    <div class="loading-moon"></div>
+    <div class="loading-stars"></div>
+    <div class="loading-shooting-star"></div>
+    <div class="loading-heart">❤️</div>
+    <div class="loading-text">Loading Cerita Kita...</div>
+  </div>
+
+  <!-- ===== PARTICLE CANVAS ===== -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav>
+    <a href="#hero" class="nav-logo">🌙 Midnight Love</a>
+    <button class="nav-toggle" aria-label="Toggle navigation menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#love-counter">Love Counter</a></li>
+      <li><a href="#love-letter">Love Letter</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#music-player">Music</a></li>
+      <li><a href="#virtual-hug">Virtual Hug</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="hero" class="section">
+    <div class="hero-bg">
+      <div class="hero-bg-galaxy"></div>
+      <div class="hero-bg-moon"></div>
+      <div class="hero-bg-aurora"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-welcome">Selamat Datang Di Cerita Kita Sayanggkuu ❤️</div>
+      <h1 class="hero-title">Happy Girlfriend Day</h1>
+      <p class="hero-subtitle">"Di antara jutaan bintang, aku tetap memilih kamu."</p>
+      <div class="hero-info">
+        <div class="hero-info-item">
+          <span class="hero-info-label">Live Clock</span>
+          <span class="hero-info-value" id="hero-clock">--:--:--</span>
+        </div>
+        <div class="hero-info-item">
+          <span class="hero-info-label">Tanggal</span>
+          <span class="hero-info-value" id="hero-date">--</span>
+        </div>
+        <div class="hero-info-item">
+          <span class="hero-info-label">Girlfriend Day</span>
+          <span class="hero-info-value">1 Agustus</span>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll Down</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M7 13l5 5 5-5M7 6l5 5 5-5"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LOVE COUNTER SECTION ===== -->
+  <section id="love-counter" class="section">
+    <h2 class="section-title">Love Counter</h2>
+    <p style="text-align:center;color:var(--text-secondary);margin-bottom:20px;opacity:0.7;">
+      Since : 2 Februari 2026
+    </p>
+    <div class="counter-container glass-card">
+      <div class="counter-box">
+        <div class="counter-number" id="counter-days">00</div>
+        <div class="counter-label">Hari</div>
+      </div>
+      <div class="counter-box">
+        <div class="counter-number" id="counter-hours">00</div>
+        <div class="counter-label">Jam</div>
+      </div>
+      <div class="counter-box">
+        <div class="counter-number" id="counter-minutes">00</div>
+        <div class="counter-label">Menit</div>
+      </div>
+      <div class="counter-box">
+        <div class="counter-number" id="counter-seconds">00</div>
+        <div class="counter-label">Detik</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LOVE LETTER SECTION ===== -->
+  <section id="love-letter" class="section">
+    <h2 class="section-title">Love Letter</h2>
+    <div class="letter-container glass-card">
+      <div class="letter-content">
+        <div class="letter-date">─── 1 Agustus 2026 ───</div>
+        <div class="letter-text"></div>
+        <div class="letter-signature">💕 Dari pinkiii</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY SECTION ===== -->
+  <section id="gallery" class="section">
+    <h2 class="section-title">Kesayangann pinkiii</h2>
+    <div class="gallery-grid"></div>
+  </section>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox">
+    <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+    <img src="" alt="">
+    <div class="lightbox-caption"></div>
+  </div>
+
+  <!-- ===== MUSIC PLAYER SECTION ===== -->
+  <section id="music-player" class="section">
+    <h2 class="section-title">Music Player</h2>
+    <div class="player-container glass-card">
+      <div class="player-card">
+        <div class="player-track-info">
+          <div class="player-track-name">🎵 Love You Like a Love Song</div>
+          <div class="player-track-artist">Untukmu Sayang 💕</div>
+        </div>
+        <div class="player-controls">
+          <button class="player-btn" id="player-prev" aria-label="Previous track">⏮</button>
+          <button class="player-btn play-btn" id="player-play" aria-label="Play/Pause">▶</button>
+          <button class="player-btn" id="player-next" aria-label="Next track">⏭</button>
+        </div>
+        <div class="player-progress">
+          <div class="player-progress-fill"></div>
+        </div>
+        <div class="player-time">
+          <span class="player-time-current">00:00</span>
+          <span class="player-time-total">03:00</span>
+        </div>
+        <div class="equalizer">
+          <div class="equalizer-bar"></div>
+          <div class="equalizer-bar"></div>
+          <div class="equalizer-bar"></div>
+          <div class="equalizer-bar"></div>
+          <div class="equalizer-bar"></div>
+          <div class="equalizer-bar"></div>
+          <div class="equalizer-bar"></div>
+          <div class="equalizer-bar"></div>
+          <div class="equalizer-bar"></div>
+          <div class="equalizer-bar"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VIRTUAL HUG SECTION ===== -->
+  <section id="virtual-hug" class="section">
+    <h2 class="section-title">Virtual Hug</h2>
+    <div class="hug-container glass-card">
+      <p style="font-size:16px;color:var(--text-secondary);margin-bottom:30px;opacity:0.7;">
+        Klik tombol di bawah untuk mendapatkan pelukan hangat
+      </p>
+      <button class="hug-button">🤗 Peluk Aku</button>
+      <div class="hug-message"></div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-stars"></div>
+    <div class="footer-text">
+      "Di bawah langit yang sama,<br>
+      aku tetap <span class="footer-heart">❤️</span> menyayangimu"
+    </div>
+    <div class="footer-copyright">
+      &copy; 2025 Midnight Love Romance &bull; Happy Girlfriend Day Sayanggkuu
+    </div>
+  </footer>
+
+  <script>
+    // Prevent FOUC
+    document.body.classList.add('loaded');
+  </script>
+  <script src="script.js"></script>
+  <audio id="audioPlayer">
+    <source src="music/mygirl.mp3" type="audio/mpeg">
+    Browser Anda tidak mendukung audio.
+</audio>
+</body>
+</html>
